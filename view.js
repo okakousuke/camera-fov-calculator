@@ -25,9 +25,6 @@ function draw() {
   const top = Math.min(245,y+scale*limit*Math.tan((tilt-v/2)*Math.PI/180))
   document.querySelector('svg').innerHTML = `
     <g font-size="19" fill="#def1f6">
-    <text x="220" y="31" fill="#ffbb74">━ 死角</text>
-    <text x="340" y="31" fill="#64ebca">━ 撮影範囲</text>
-    <text x="510" y="31">┄ 光軸</text>
     <path d="M50 ${y} L${x(near)} 245 H${end} V${top} Z" fill="#35dec0" opacity=".24"/>
     <path d="M50 ${y} L${x(center)} 245" stroke="white" stroke-dasharray="6 6"/>
     <path d="M50 ${y} V245 H650" stroke="#97afbd" stroke-width="3" fill="none"/>
@@ -36,6 +33,9 @@ function draw() {
     <circle cx="50" cy="${y}" r="10" fill="white"/>
     <text x="70" y="${y-10}">${h} m</text>
     ${[0,1,2,3,4].map(i=>`<text x="${50+i*150}" y="282" text-anchor="middle">${+(limit*i/4).toFixed(2)} m</text>`).join('')}
+    <text x="220" y="31" fill="#ffbb74">━ 死角</text>
+    <text x="340" y="31" fill="#64ebca">━ 撮影範囲</text>
+    <text x="510" y="31">┄ 光軸</text>
     </g>`
   const metres = n => n.toFixed(2)+' m'
   document.querySelector('section').innerHTML = [

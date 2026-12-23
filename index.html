@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>カメラの撮影範囲 | Camera FOV</title>
+<style>
+*{box-sizing:border-box}
+body{margin:auto;max-width:1140px;padding:4vw 3vw;background:#f3f6f7;color:#112e40;font:16px/1.6 system-ui,sans-serif}
+header,label,section{display:flex;align-items:center;justify-content:space-between;gap:12px}
+small{color:#08776c;letter-spacing:.13em;font-weight:bold}
+h1{font-size:clamp(24px,4vw,36px);margin:4px 0 24px}
+main{display:grid;grid-template-columns:310px 1fr;gap:18px}
+form,article{background:white;border-radius:18px;padding:24px;min-width:0;border:1px solid #dae4e8}
+input{accent-color:#00776b;width:100%;margin:7px 0 15px;cursor:pointer}
+output,b{font-weight:700;font-variant-numeric:tabular-nums;color:#00776b}
+button{border:1px solid #bccdd2;border-radius:24px;background:white;padding:9px 16px;cursor:pointer;white-space:nowrap}
+svg{display:block;width:100%;background:#102e43;border-radius:12px;margin:14px 0 22px}
+section{display:grid;grid-template-columns:1fr 1fr}
+section div{padding:14px;background:#edf6f4;border-radius:10px;font-size:14px}
+b{display:block;font-size:clamp(18px,2vw,26px)}
+p{font-size:14px;color:#486171}
+@media(max-width:800px){main{display:flex;flex-direction:column-reverse}article,form{padding:15px}section div{padding:9px}body{padding:16px}}
+</style>
+<header><div><small>CAMERA FOV　/　01</small><h1>カメラの撮影範囲</h1></div><button type="reset" form="controls">初期値に戻す</button></header>
+<main>
+<form id="controls"></form>
+<article>
+<strong>真横から見た地面の撮影範囲</strong>
+<svg viewBox="0 0 700 315" role="img" aria-label="橙は死角、緑は撮影範囲、破線は光軸。縦横は同じ縮尺"></svg>
+<section aria-live="polite"></section>
+<p>カメラの真下を 0 m とし、前方だけを表示します。俯角は水平から下向きの角度です。遠端が図の外にある場合は右端で図を切っています。</p>
+<p>撮影幅とブレは光軸が地面と交わる位置での概算です。被写体は画面の左右方向に等速で動くと仮定します。</p>
+</article>
+</main>
+<script src="geometry.js"></script>
+<script src="view.js"></script>
+</html>

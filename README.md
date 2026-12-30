@@ -6,6 +6,20 @@ An offline camera placement calculator with a live SVG side view and a lateral m
 
 [![PayPalで開発を支援する](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://paypal.me/okako1124)
 
+## バージョン・検証情報
+
+| 項目 | 内容 |
+|---|---|
+| バージョン | v0.1.0（初回ソース固定版） |
+| 基準 | [公開済みコードのコミット](https://github.com/okakousuke/camera-fov-calculator/tree/95fcac2273666f9f2534a99bf1e6e3ecfa9fd357) |
+| 動作環境 | ブラウザでオフライン利用、試験はNode.js 20以降 |
+| 再現・使い方 | 下記「試し方／計算の前提／テスト」を参照 |
+| 確認範囲 | 既存READMEに自動試験の手順・幾何計算の前提を記載 |
+| 未確認・制約 | 実機では未検証。レンズ歪み・手ぶれ・地面傾斜・遮蔽物は対象外。 |
+| ライセンス | [MIT License](LICENSE) |
+
+このタグは公開済みソースを固定するものです。版固定時は README のみ更新し、コード・試験ファイルを変更していません。既存の確認記録と未確認事項を区別し、今回の版固定時に新規試験は実施していません。
+
 ## 試し方
 
 ダウンロードしたフォルダの [index.html](index.html) をブラウザで開きます。サーバーもライブラリも不要です。

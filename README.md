@@ -6,6 +6,18 @@ An offline camera placement calculator with a live SVG side view and a lateral m
 
 [![PayPalで開発を支援する](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://paypal.me/okako1124)
 
+## 画面例
+
+初期値（設置高さ3 m、俯角45°、垂直画角60°）では、足元の死角が0.80 m、撮影範囲の遠端が11.20 mです。
+
+![初期値の画面。側面図に橙の死角と緑の撮影範囲が表示され、死角0.80 m、遠端11.20 mを示している](docs/images/fov-default.png)
+
+俯角だけを30°に変えると、死角は1.73 mに広がり、遠端は「上限なし」になります。
+
+![俯角30°の画面。撮影範囲が図の右端まで続き、死角1.73 m、遠端「上限なし」を示している](docs/images/fov-tilt-30.png)
+
+入力値は説明用の例で、実在の設置環境のものではありません。
+
 ## バージョン・検証情報
 
 | 項目 | 内容 |
